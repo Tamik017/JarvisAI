@@ -84,10 +84,12 @@ git clone https://github.com/Tamik017/JarvisAI.git
 
 bash
 dotnet publish JarvisApp.csproj -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true /p:IncludeNativeLibrariesForSelfExtract=true
+
 🗺 Планы на будущее (Roadmap)
 □ Добавить кастомные нейронные голоса (Piper TTS / Edge TTS) для более реалистичного звучания.
 □ Интеграция с Telegram (отправка сообщений голосом).
 □ Управление умным домом (Яндекс.Алиса / Home Assistant).
 □ Плагинная архитектура для легкого добавления новых команд.
+
 📄 Лицензия
 Этот проект распространяется под лицензией MIT. Вы можете свободно использовать, изменять и распространять код.
