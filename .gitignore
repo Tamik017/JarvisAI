@@ -1,0 +1,12 @@
+﻿# Игнорируем папки сборки Visual Studio
+bin/
+obj/
+.vs/
+
+# Игнорируем тяжелые модели ИИ 
+resources/*.bin
+resources/*.onnx
+
+# Игнорируем базу данных SQLite
+*.db
+*.sqlite
